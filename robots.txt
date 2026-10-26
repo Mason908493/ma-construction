@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mason908493.github.io/ma-construction/sitemap.xml

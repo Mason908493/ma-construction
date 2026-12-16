@@ -14,7 +14,7 @@ window.MA = {
   company: {
     name: "M.A. Construction Services",
     phone: "(512) 763-2391",
-    email: "m.aconstructionserve1@gmail.com",
+    email: "m.aconstructionserv1@gmail.com",
     area: "San Marcos to Killeen",
     instagram: "#",                      // placeholder
     facebook: "#",                       // placeholder
